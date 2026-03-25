@@ -1,7 +1,7 @@
 # 🗺️ Spatial Data Learning & Automation Portfolio
 
 ## 👤 About Me
-I am a Geography and Resource Management (GRMG) undergraduate at The Chinese University of Hong Kong (CUHK), currently on an exchange program in Sweden. 
+I am a Geography and Resource Management (GRMD) undergraduate at The Chinese University of Hong Kong (CUHK), currently on an exchange program in Sweden. 
 
 This repository serves as my learning hub and portfolio for exploring spatial data analysis, automated workflows, and the integration of Large Language Models (LLMs / Vibe Coding) to solve urban and environmental challenges.
 
