@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_11831e6504b919a214f10682fcf6fbda {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_11831e6504b919a214f10682fcf6fbda" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_11831e6504b919a214f10682fcf6fbda = L.map(
+                "map_11831e6504b919a214f10682fcf6fbda",
+                {
+                    center: [40.0, 70.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_16cca0511400293d3146958a23bbb68c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_16cca0511400293d3146958a23bbb68c.addTo(map_11831e6504b919a214f10682fcf6fbda);
+        
+    
+            var marker_8f91a974de36c3360ea20817c2cb0c13 = L.marker(
+                [39.9042, 116.4074],
+                {
+}
+            ).addTo(map_11831e6504b919a214f10682fcf6fbda);
+        
+    
+            var icon_eb0b09a234d21a5982c4b80a9894d8e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "leaf",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d8f31003cb605b588b960e311b66455 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_758575644a16df1e7330a295a382cc60 = $(`<div id="html_758575644a16df1e7330a295a382cc60" style="width: 100.0%; height: 100.0%;"><b>Beijing (WRI)</b><br>Low-Carbon Policies: 45</div>`)[0];
+                popup_0d8f31003cb605b588b960e311b66455.setContent(html_758575644a16df1e7330a295a382cc60);
+            
+        
+
+        marker_8f91a974de36c3360ea20817c2cb0c13.bindPopup(popup_0d8f31003cb605b588b960e311b66455)
+        ;
+
+        
+    
+    
+                marker_8f91a974de36c3360ea20817c2cb0c13.setIcon(icon_eb0b09a234d21a5982c4b80a9894d8e7);
+            
+    
+            var marker_5fe4fbf09dc02e07f9db8d6c69d06707 = L.marker(
+                [22.3193, 114.1694],
+                {
+}
+            ).addTo(map_11831e6504b919a214f10682fcf6fbda);
+        
+    
+            var icon_e5ad80a240dfe6c5dc19fd326c13685f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "leaf",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ddc6ae27db56ceedd5d46952d5804086 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_915d55be31465ae661e80dddb13e475f = $(`<div id="html_915d55be31465ae661e80dddb13e475f" style="width: 100.0%; height: 100.0%;"><b>Hong Kong (CUHK)</b><br>Low-Carbon Policies: 32</div>`)[0];
+                popup_ddc6ae27db56ceedd5d46952d5804086.setContent(html_915d55be31465ae661e80dddb13e475f);
+            
+        
+
+        marker_5fe4fbf09dc02e07f9db8d6c69d06707.bindPopup(popup_ddc6ae27db56ceedd5d46952d5804086)
+        ;
+
+        
+    
+    
+                marker_5fe4fbf09dc02e07f9db8d6c69d06707.setIcon(icon_e5ad80a240dfe6c5dc19fd326c13685f);
+            
+    
+            var marker_8c0f650907311d2412b7b601c4085035 = L.marker(
+                [55.7047, 13.191],
+                {
+}
+            ).addTo(map_11831e6504b919a214f10682fcf6fbda);
+        
+    
+            var icon_034a1c2d7d0234a2756fb04389c75341 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "leaf",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f66beaad3165dca2260092b6124e9881 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52be0cbc179314e8703e9964bd958987 = $(`<div id="html_52be0cbc179314e8703e9964bd958987" style="width: 100.0%; height: 100.0%;"><b>Lund (Sweden)</b><br>Low-Carbon Policies: 128</div>`)[0];
+                popup_f66beaad3165dca2260092b6124e9881.setContent(html_52be0cbc179314e8703e9964bd958987);
+            
+        
+
+        marker_8c0f650907311d2412b7b601c4085035.bindPopup(popup_f66beaad3165dca2260092b6124e9881)
+        ;
+
+        
+    
+    
+                marker_8c0f650907311d2412b7b601c4085035.setIcon(icon_034a1c2d7d0234a2756fb04389c75341);
+            
+</script>
+</html>
